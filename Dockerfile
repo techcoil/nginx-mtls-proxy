@@ -1,5 +1,5 @@
 # Pinned by tag + digest; updated by Renovate (see renovate.json)
-FROM nginx/nginx-unprivileged:1.30.9-alpine@sha256:46616058d7d2fc49ef4c690a474cff668ad5a97e161e1e76b71d66a764c24330
+FROM nginx/nginx-unprivileged:1.30.9-alpine@sha256:4d4a6da0f8f556d28219a23cf9560936a6c340575989adb5446e56847bf74829
 
 ARG PORT=8080
 
